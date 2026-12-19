@@ -1,0 +1,32 @@
+Variable 1,Variable 2,r,p,q
+Temperature,GPP,0.725,0.00337,0.02090
+Temperature,ER,0.734,0.00280,0.02090
+Temperature,GPP/ER,-0.170,0.56027,0.62805
+Temperature,GPP/Chl-a,0.651,0.01162,0.05144
+Chl-a,GPP,0.160,0.58380,0.62805
+Chl-a,ER,0.182,0.53339,0.62805
+Chl-a,GPP/ER,-0.159,0.58753,0.62805
+Chl-a,GPP/Chl-a,-0.688,0.00657,0.03395
+Cyanobacteria %,GPP,0.458,0.09943,0.17125
+Cyanobacteria %,ER,0.184,0.52822,0.62805
+Cyanobacteria %,GPP/ER,0.375,0.18708,0.27617
+Cyanobacteria %,GPP/Chl-a,0.781,0.00097,0.01511
+Phosphate,GPP,0.487,0.07703,0.14925
+Phosphate,ER,-0.056,0.84854,0.87683
+Phosphate,GPP/ER,0.452,0.10498,0.17129
+Phosphate,GPP/Chl-a,0.733,0.00284,0.02090
+Nitrate + nitrite,GPP,-0.004,0.99011,0.99011
+Nitrate + nitrite,ER,-0.581,0.02935,0.06999
+Nitrate + nitrite,GPP/ER,0.844,0.00015,0.00452
+Nitrate + nitrite,GPP/Chl-a,0.210,0.47128,0.60874
+Ammonium,GPP,0.292,0.31048,0.43750
+Ammonium,ER,-0.216,0.45741,0.60874
+Ammonium,GPP/ER,0.624,0.01718,0.06030
+Ammonium,GPP/Chl-a,0.614,0.01952,0.06052
+Cyanobacteria %,Temperature,0.597,0.02409,0.06224
+Cyanobacteria %,Chl-a,-0.558,0.03812,0.07991
+Cyanobacteria %,Phosphate,0.479,0.08337,0.15204
+Cyanobacteria %,Nitrate + nitrite,0.385,0.17405,0.26978
+Cyanobacteria %,Ammonium,0.557,0.03866,0.07991
+GPP,ER,0.605,0.02203,0.06207
+Cyanobacteria %,"GPP/Chl-a (partial, T)",0.644,0.01751,0.06030

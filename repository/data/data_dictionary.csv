@@ -1,0 +1,33 @@
+file,column,unit,description
+observations.csv,date,ISO 8601,Sampling date as interpreted in manuscript (2025; verify).
+observations.csv,source_workbook_date,ISO 8601,Unmodified oxygen/environmental worksheet date.
+observations.csv,source_phytoplankton_date,ISO 8601,Unmodified phytoplankton worksheet date.
+observations.csv,temperature_degC,deg C,Surface water temperature.
+observations.csv,chlorophyll_a_mg_m3,mg m^-3,Calculated chlorophyll a concentration from original workbook.
+observations.csv,phosphate_uM,umol L^-1,Calculated dissolved phosphate concentration.
+observations.csv,nitrate_nitrite_uM,umol L^-1,Calculated nitrate + nitrite concentration.
+observations.csv,ammonium_source_uM,umol L^-1,Ammonium as recorded in original workbook.
+observations.csv,ammonium_analysis_uM,umol L^-1,"Ammonium used to reproduce manuscript; 0 to 0.01 on 2025-10-10 only, rationale pending verification."
+observations.csv,cyanobacteria_cells_mL,cells mL^-1,"Cyanobacteria group abundance, pooled two 0.1 mL counts."
+observations.csv,diatoms_cells_mL,cells mL^-1,"Diatoms group abundance, pooled two 0.1 mL counts."
+observations.csv,other_cells_mL,cells mL^-1,"Other group abundance, pooled two 0.1 mL counts."
+observations.csv,initial_reading_1,workbook titration reading (unit not confirmed),Replicate 1 for initial treatment; workbook uses factor 2 to convert reading differences into DO concentration differences.
+observations.csv,initial_reading_2,workbook titration reading (unit not confirmed),Replicate 2 for initial treatment; workbook uses factor 2 to convert reading differences into DO concentration differences.
+observations.csv,initial_reading_3,workbook titration reading (unit not confirmed),Replicate 3 for initial treatment; workbook uses factor 2 to convert reading differences into DO concentration differences.
+observations.csv,initial_reading_4,workbook titration reading (unit not confirmed),Replicate 4 for initial treatment; workbook uses factor 2 to convert reading differences into DO concentration differences.
+observations.csv,dark_reading_1,workbook titration reading (unit not confirmed),Replicate 1 for dark treatment; workbook uses factor 2 to convert reading differences into DO concentration differences.
+observations.csv,dark_reading_2,workbook titration reading (unit not confirmed),Replicate 2 for dark treatment; workbook uses factor 2 to convert reading differences into DO concentration differences.
+observations.csv,dark_reading_3,workbook titration reading (unit not confirmed),Replicate 3 for dark treatment; workbook uses factor 2 to convert reading differences into DO concentration differences.
+observations.csv,dark_reading_4,workbook titration reading (unit not confirmed),Replicate 4 for dark treatment; workbook uses factor 2 to convert reading differences into DO concentration differences.
+observations.csv,light_reading_1,workbook titration reading (unit not confirmed),Replicate 1 for light treatment; workbook uses factor 2 to convert reading differences into DO concentration differences.
+observations.csv,light_reading_2,workbook titration reading (unit not confirmed),Replicate 2 for light treatment; workbook uses factor 2 to convert reading differences into DO concentration differences.
+observations.csv,light_reading_3,workbook titration reading (unit not confirmed),Replicate 3 for light treatment; workbook uses factor 2 to convert reading differences into DO concentration differences.
+observations.csv,light_reading_4,workbook titration reading (unit not confirmed),Replicate 4 for light treatment; workbook uses factor 2 to convert reading differences into DO concentration differences.
+taxon_counts.csv,workbook_taxon_label_ja,text,"Original Japanese taxon name, without taxonomic reinterpretation."
+taxon_counts.csv,analysis_group,category,"cyanobacteria, diatoms, or other."
+taxon_groups.csv,workbook_taxon_label_ja,text,"Original Japanese taxon name, without taxonomic reinterpretation."
+taxon_groups.csv,analysis_group,category,"cyanobacteria, diatoms, or other."
+taxon_groups.csv,workbook_row,row index,Original worksheet row.
+taxon_counts.csv,date,ISO 8601,Sampling date as interpreted in manuscript.
+taxon_counts.csv,count_replicate_1_per_0_1mL,cells per 0.1 mL,First recorded replicate; blank denotes no recorded count and is treated as zero.
+taxon_counts.csv,count_replicate_2_per_0_1mL,cells per 0.1 mL,Second recorded replicate; blank denotes no recorded count and is treated as zero.

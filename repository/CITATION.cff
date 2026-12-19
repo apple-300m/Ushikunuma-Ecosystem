@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this reproducibility package, please cite the archived software release."
+title: "Lake Ushikunuma metabolism analysis"
+type: software
+authors:
+  - family-names: Hashimoto
+    given-names: Shinji
+    orcid: "https://orcid.org/0000-0002-5194-2191"
+    affiliation: "Teikyo University of Science, Japan"
+  - family-names: Hirose
+    given-names: Riku
+    affiliation: "Teikyo University of Science, Japan"
+version: "1.0.0"
+license: MIT

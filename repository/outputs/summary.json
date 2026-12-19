@@ -1,0 +1,9 @@
+{
+  "n": 14,
+  "positive_NEP_dates": 14,
+  "ER_GPP_intercept": 0.165354612480765,
+  "ER_GPP_slope": 0.25971796319462126,
+  "ER_GPP_R2": 0.36542619101738505,
+  "threshold_GPP": 0.22336704696271992,
+  "input_ammonium": "manuscript"
+}
